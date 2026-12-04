@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "6.7",
-  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v6.7-splashfix.apk",
-  "changelog": "修复启动黑屏白屏，改为奶油薄荷首屏底色。",
+  "versionCode": 20,
+  "versionName": "6.8",
+  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v6.8-brandsplash.apk",
+  "changelog": "启动页显示学院品牌封面，避免黑白屏。",
   "force": false
 }
