@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "6.10",
-  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v6.10-nativeoverlay.apk",
-  "changelog": "原生品牌遮罩保持到H5首帧，彻底消除启动空档。",
+  "versionCode": 24,
+  "versionName": "7.1",
+  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v7.1-native-official.apk",
+  "changelog": "正式版改为原生本地包，内置课时图片，启动无空档。",
   "force": false
 }
