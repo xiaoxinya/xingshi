@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "6.5",
-  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v6.5-register.apk",
-  "changelog": "注册后按系统引导：安卓下载App，苹果添加到主屏幕。",
+  "versionCode": 18,
+  "versionName": "6.6",
+  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v6.6-h5shell.apk",
+  "changelog": "App改为直接加载线上H5，修复登录页主题回切变黑。",
   "force": false
 }
