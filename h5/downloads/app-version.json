@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "6.4",
-  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v6.4-covermint.apk",
-  "changelog": "课程封面改为奶油薄荷主题，封面文案精简为四字。",
+  "versionCode": 17,
+  "versionName": "6.5",
+  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v6.5-register.apk",
+  "changelog": "注册后按系统引导：安卓下载App，苹果添加到主屏幕。",
   "force": false
 }
