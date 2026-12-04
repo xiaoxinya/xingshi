@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "5.6",
-  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v5.6-savefix.apk",
-  "changelog": "修复滑动续期后开通会员等保存操作未落库的问题。",
+  "versionCode": 9,
+  "versionName": "5.7",
+  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v5.7-renewal.apk",
+  "changelog": "续费会员可在原有效期上叠加 365 天。",
   "force": false
 }
