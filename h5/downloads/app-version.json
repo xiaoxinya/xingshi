@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "5.8",
-  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v5.8-quiz.apk",
-  "changelog": "课时小测支持单选、多选、判断、填空、简答。",
+  "versionCode": 11,
+  "versionName": "5.9",
+  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v5.9-quizstyle.apk",
+  "changelog": "优化课后小测题型标签、选项与间距样式。",
   "force": false
 }
