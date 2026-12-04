@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="字节系单品实操 课程封面">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16161C"/>
+      <stop offset="0.55" stop-color="#241C10"/>
+      <stop offset="1" stop-color="#0E0E12"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.24" r="0.72">
+      <stop offset="0" stop-color="rgba(232,184,75,0.16)"/>
+      <stop offset="1" stop-color="rgba(14,14,18,0)"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8B84B" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#B78B35" stop-opacity="0.35"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-width="0.6" opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="#0E0E12"/>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+  <rect width="800" height="450" fill="url(#glow)"/>
+  <g opacity="0.34"><g><circle cx="638" cy="214" r="54" fill="none" stroke="#E8B84B" stroke-width="1.4" opacity="0.50"/><circle cx="638" cy="214" r="96" fill="none" stroke="#E8B84B" stroke-width="0.8" opacity="0.46"/><circle cx="638" cy="214" r="138" fill="none" stroke="#E8B84B" stroke-width="1.4" opacity="0.41"/><circle cx="638" cy="214" r="180" fill="none" stroke="#E8B84B" stroke-width="0.8" opacity="0.36"/><circle cx="638" cy="214" r="224" fill="none" stroke="#E8B84B" stroke-width="1.4" opacity="0.32"/><circle cx="638" cy="214" r="16" fill="#E8B84B" opacity="0.22"/></g></g>
+  <rect x="0" y="0" width="6" height="450" fill="url(#edge)"/>
+  <rect x="56" y="44" width="132" height="38" rx="19" fill="#E8B84B" fill-opacity="0.12" stroke="#E8B84B" stroke-opacity="0.45"/>
+  <circle cx="76" cy="63" r="4" fill="#E8B84B"/>
+  <text x="90" y="69" fill="#E8B84B" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="19" font-weight="600" letter-spacing="1">网赚入门</text>
+  <text x="56" y="216" fill="#F5F5F7" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="48" font-weight="700" letter-spacing="1">字节系单品实操</text>
+  <rect x="56" y="250" width="48" height="3" rx="1.5" fill="#E8B84B" opacity="0.9"/>
+  <text x="56" y="286" fill="#B4B4C0" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="21" letter-spacing="1">共 5 节 · 图文课程</text>
+  <line x1="56" y1="392" x2="744" y2="392" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <text x="56" y="422" fill="#8E8E9C" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="17" letter-spacing="2">一斗米学院 · COURSE</text>
+  <text x="744" y="422" text-anchor="end" fill="#E8B84B" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC',sans-serif" font-size="17" letter-spacing="1" opacity="0.85">04 / 17</text>
+</svg>

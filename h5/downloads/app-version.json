@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "6.2",
-  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v6.2-score.apk",
-  "changelog": "课后小测增加百分制分数与再做一次。",
+  "versionCode": 15,
+  "versionName": "6.3",
+  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v6.3-covers.apk",
+  "changelog": "全部课程新增统一风格封面。",
   "force": false
 }
