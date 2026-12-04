@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "5.9",
-  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v5.9-quizstyle.apk",
-  "changelog": "优化课后小测题型标签、选项与间距样式。",
+  "versionCode": 12,
+  "versionName": "6.0",
+  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v6.0-tablefix.apk",
+  "changelog": "课时正文支持表格，修复导入课程表格显示。",
   "force": false
 }
