@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "6.0",
-  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v6.0-tablefix.apk",
-  "changelog": "课时正文支持表格，修复导入课程表格显示。",
+  "versionCode": 13,
+  "versionName": "6.1",
+  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v6.1-images.apk",
+  "changelog": "修复导入课时图片显示，课程目录增加节号。",
   "force": false
 }
