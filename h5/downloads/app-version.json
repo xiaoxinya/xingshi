@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "6.6",
-  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v6.6-h5shell.apk",
-  "changelog": "App改为直接加载线上H5，修复登录页主题回切变黑。",
+  "versionCode": 19,
+  "versionName": "6.7",
+  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v6.7-splashfix.apk",
+  "changelog": "修复启动黑屏白屏，改为奶油薄荷首屏底色。",
   "force": false
 }
