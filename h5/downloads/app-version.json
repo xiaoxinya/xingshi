@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "6.8",
-  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v6.8-brandsplash.apk",
-  "changelog": "启动页显示学院品牌封面，避免黑白屏。",
+  "versionCode": 21,
+  "versionName": "6.9",
+  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v6.9-webviewbg.apk",
+  "changelog": "修复WebView白屏空档，启动过程统一奶油薄荷底色。",
   "force": false
 }
