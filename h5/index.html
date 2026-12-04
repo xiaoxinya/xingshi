@@ -13,6 +13,14 @@
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230E0E12'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23FFC53D' stroke-width='4'/%3E%3Cpath d='M32 17v30M22 32h20' stroke='%23FFC53D' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E"
     />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('qiming-site-theme');
+          if (theme) document.documentElement.dataset.theme = theme;
+        } catch (e) {}
+      })();
+    </script>
     <style>
       #app-loading{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:#0E0E12;color:#F5F5F7;transition:opacity .28s ease}
       #app-loading.is-hidden{opacity:0;pointer-events:none}
@@ -22,8 +30,8 @@
       #app-loading .loading-tip{font-size:12px;color:#9CA3AF}
       @keyframes app-loading-spin{to{transform:rotate(360deg)}}
     </style>
-    <script type="module" crossorigin src="https://cdn.jsdelivr.net/gh/xiaoxinya/xingshi@v1.6.0/h5/assets/index-AXhTeu9F.js" onerror="var s=document.createElement('script');s.type='module';s.crossOrigin='anonymous';s.src='/assets/index-AXhTeu9F.js';document.head.appendChild(s)"></script>
-    <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/xiaoxinya/xingshi@v1.6.0/h5/assets/index-CxjNOQIS.css" onerror="this.onerror=null;this.href='/assets/index-CxjNOQIS.css'">
+    <script type="module" crossorigin src="https://cdn.jsdelivr.net/gh/xiaoxinya/xingshi@v1.6.1/h5/assets/index-DhK7HBsE.js" onerror="var s=document.createElement('script');s.type='module';s.crossOrigin='anonymous';s.src='/assets/index-DhK7HBsE.js';document.head.appendChild(s)"></script>
+    <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/xiaoxinya/xingshi@v1.6.1/h5/assets/index-CxjNOQIS.css" onerror="this.onerror=null;this.href='/assets/index-CxjNOQIS.css'">
   </head>
   <body>
     <div id="app-loading">
