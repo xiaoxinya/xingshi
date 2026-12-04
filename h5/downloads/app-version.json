@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.3",
-  "apkUrl": "http://38.76.183.158:8080/downloads/qiming-academy-v1.0.3.apk",
-  "changelog": "1. 更新检查改为仅在打开 App 时执行一次；\n2. 去掉切回前台和定时检查。",
+  "versionCode": 8,
+  "versionName": "5.6",
+  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v5.6-savefix.apk",
+  "changelog": "修复滑动续期后开通会员等保存操作未落库的问题。",
   "force": false
 }
