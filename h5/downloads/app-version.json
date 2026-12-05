@@ -1,7 +1,7 @@
 {
   "versionCode": 33,
-  "versionName": "8.0",
-  "apkUrl": "http://38.76.183.158:8080/download/yidoumi-v8.0-native-official.apk",
-  "changelog": "后台可手动调整商城会员等级。",
+  "versionName": "8.1",
+  "apkUrl": "http://38.76.183.158:8080/download/yidoumi-v8.1-native-official.apk",
+  "changelog": "商城手动等级改为保底，仍可按条件自动升级。",
   "force": false
 }
