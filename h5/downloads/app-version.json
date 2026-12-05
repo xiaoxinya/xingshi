@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "7.1",
-  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v7.1-native-official.apk",
-  "changelog": "正式版改为原生本地包，内置课时图片，启动无空档。",
+  "versionCode": 26,
+  "versionName": "7.3",
+  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v7.3-native-official.apk",
+  "changelog": "商城我的与底部栏显示未完成订单数。",
   "force": false
 }
