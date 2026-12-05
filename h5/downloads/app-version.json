@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "7.3",
-  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v7.3-native-official.apk",
-  "changelog": "商城我的与底部栏显示未完成订单数。",
+  "versionCode": 27,
+  "versionName": "7.4",
+  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v7.4-native-official.apk",
+  "changelog": "商城我的订单入口显示未完成订单数。",
   "force": false
 }
