@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "7.7",
-  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v7.7-native-official.apk",
-  "changelog": "修复混合内容拦截并延长启动品牌封面显示。",
+  "versionCode": 33,
+  "versionName": "8.0",
+  "apkUrl": "http://38.76.183.158:8080/download/yidoumi-v8.0-native-official.apk",
+  "changelog": "后台可手动调整商城会员等级。",
   "force": false
 }
