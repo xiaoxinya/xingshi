@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "7.5",
-  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v7.5-native-official.apk",
-  "changelog": "课程目录已学进度按当前用户学习记录实时显示。",
+  "versionCode": 30,
+  "versionName": "7.7",
+  "apkUrl": "http://38.76.183.158:8080/download/xingshi-v7.7-native-official.apk",
+  "changelog": "修复混合内容拦截并延长启动品牌封面显示。",
   "force": false
 }
