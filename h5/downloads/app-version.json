@@ -1,7 +1,7 @@
 {
   "versionCode": 33,
-  "versionName": "8.5",
-  "apkUrl": "http://38.76.183.158:8080/download/yidoumi-v8.5-native-official.apk",
-  "changelog": "优化登录速度，使用本地快照缓存加速水合。",
+  "versionName": "8.6",
+  "apkUrl": "http://38.76.183.158:8080/download/yidoumi-v8.6-native-official.apk",
+  "changelog": "紧急修复账号密码保护与退出登录主题覆盖",
   "force": false
 }
