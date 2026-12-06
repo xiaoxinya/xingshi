@@ -1,7 +1,7 @@
 {
   "versionCode": 33,
-  "versionName": "8.2",
-  "apkUrl": "http://38.76.183.158:8080/download/yidoumi-v8.2-native-official.apk",
-  "changelog": "修复登录自动掉线并新增 AUTH_TRACE 会话日志。",
+  "versionName": "8.3",
+  "apkUrl": "http://38.76.183.158:8080/download/yidoumi-v8.3-native-official.apk",
+  "changelog": "新增全局异常与错误日志 ERROR_TRACE。",
   "force": false
 }
